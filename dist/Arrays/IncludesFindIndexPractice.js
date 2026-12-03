@@ -1,0 +1,15 @@
+"use strict";
+const fruits = ["apple", "banana", "cherry"];
+console.log(`Does banana exists in fruits array: `, fruits.includes("banana"));
+const numberArr = [10, 30, 60, 90];
+const greaterThanFifty = numberArr.find(num => num > 50);
+console.log(greaterThanFifty);
+const animals = ["cat", "dog", "cow"];
+const dogIndex = animals.findIndex(n => n === "dog");
+console.log(`Dog Index is ${dogIndex}`);
+const arr3 = [3, -2, 5];
+const isAnyNegativeNum = arr3.some(n => n < 0);
+console.log(`Is there any negative number : ${isAnyNegativeNum}`);
+const arr4 = [2, 4, 6];
+const allPositive = arr4.every(n => n > 0);
+console.log(`All Positive numbers? : ${allPositive}`);

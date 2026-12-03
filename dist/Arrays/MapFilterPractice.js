@@ -1,0 +1,12 @@
+"use strict";
+const numArr = [1, 2, 3];
+const mulBy2Arr = numArr.map(n => n * 2);
+console.log(`Original number array ${numArr}`);
+console.log(`using map mul by 2: ${mulBy2Arr}`);
+const alphabets = ["one", "two", "three"];
+const upperCaseLetters = alphabets.map(e => e.toUpperCase());
+console.log(`Upper case letters : ${upperCaseLetters}`);
+const numArr2 = [10, 15, 20, 25];
+const evenNo = numArr2.filter(e => (e % 2) === 0);
+console.log(`Original number array: ${numArr2}`);
+console.log(`Even no extracted using filters: ${evenNo}`);

@@ -1,28 +1,20 @@
-var __spreadArray = (this && this.__spreadArray) || function (to, from, pack) {
-    if (pack || arguments.length === 2) for (var i = 0, l = from.length, ar; i < l; i++) {
-        if (ar || !(i in from)) {
-            if (!ar) ar = Array.prototype.slice.call(from, 0, i);
-            ar[i] = from[i];
-        }
-    }
-    return to.concat(ar || Array.prototype.slice.call(from));
-};
-var fruits = ["mango", "apple", "banana"];
+"use strict";
+const fruits = ["mango", "apple", "banana"];
 fruits.sort();
-console.log("After soring ".concat(fruits));
-var letters = ["f", "B", "a", "M"];
-var copyofLetters = __spreadArray([], letters, true);
-console.log("normal sort of letters array : ".concat(copyofLetters.sort()));
-letters.sort(function (a, b) { return a.localeCompare(b); });
-console.log("Sort using locale Compare : ".concat(letters));
+console.log(`After soring ${fruits}`);
+const letters = ["f", "B", "a", "M"];
+const copyofLetters = [...letters];
+console.log(`normal sort of letters array : ${copyofLetters.sort()}`);
+letters.sort((a, b) => a.localeCompare(b));
+console.log(`Sort using locale Compare : ${letters}`);
 //Numeric Sort
-var nums = [20, 5, 10];
-var numsSorted = __spreadArray([], nums, true).sort(function (a, b) { return a - b; });
-console.log("Sort in ascending order : " + numsSorted);
+const nums = [20, 5, 10];
+const numsSorted = [...nums].sort((a, b) => a - b);
+console.log(`Sort in ascending order : ` + numsSorted);
 //Numeric Descending Sort
-var numDescending = __spreadArray([], nums, true).sort(function (a, b) { return b - a; });
-console.log("Sorting in descending order : ".concat(numDescending));
+const numDescending = [...nums].sort((a, b) => b - a);
+console.log(`Sorting in descending order : ${numDescending}`);
 //Task 4 — reverse
-var arr = ["A", "B", "C"];
+const arr = ["A", "B", "C"];
 arr.reverse();
-console.log("After reversing : ".concat(arr));
+console.log(`After reversing : ${arr}`);
